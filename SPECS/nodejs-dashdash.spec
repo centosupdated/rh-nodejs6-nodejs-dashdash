@@ -10,7 +10,7 @@
 
 Name:           %{?scl_prefix}nodejs-%{srcname}
 Version:        1.13.1
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        A light, featureful and explicit option parsing library for node.js
 License:        MIT
 URL:            https://github.com/trentm/node-dashdash
@@ -59,6 +59,9 @@ nodeunit test/*.test.js
 %{nodejs_sitelib}/%{srcname}
 
 %changelog
+* Mon May 28 2018 Zuzana Svetlikova <zsvetlik@redhat.com> - 1.13.1-2
+- Resolves: RHBZ#1543198, rebuild for multiarch
+
 * Thu Sep 22 2016 Zuzana Svetlikova <zsvetlik@redhat.com> - 1.13.1-1
 - Update
 
